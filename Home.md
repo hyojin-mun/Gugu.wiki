@@ -130,3 +130,40 @@ public class gugu {
 	}
 }
 ```
+
+***
+
+7. 클래스 사용
+* gugu.java
+```
+public class gugu {
+		public static int[] cal(int n) {
+		int result[]= new int[9];	//배열 생성
+		for(int i=0;i<result.length;i++) {	//배열의 시작은 0
+			result[i]=n*(i+1);	//배열에 값 저장
+		}
+		return result;
+		}
+	public static void print(int[] result, int n) {
+		
+		for(int i=0;i<result.length;i++) {
+			System.out.println(n+"*"+(i+1)+"="+result[i]+"	");
+		}
+	}
+}
+```
+* guguMain.java
+```
+
+public class guguMain {
+	public static void main(String[] args) {
+		
+		for(int i=1;i<10;i++) {
+			int[] result=gugu.cal(i);
+			gugu.print(result, i);
+			
+		}
+	}
+}
+
+```
