@@ -190,4 +190,3 @@ public class guguMission {
 	}
 }
 ```
-![](C:\Users\C556\Desktop\guguMission.PNG)
