@@ -73,3 +73,21 @@ public class gugu {
 	}
 }
 ```
+
+***
+
+5. 배열 사용
+```
+public class gugu {
+	public static void main(String[] args) {
+		
+		int[] result = new int[9]; //배열 생성_숫자 9개를 가지는 배열	
+		for(int n=1;n<10;n++) {
+			for(int i=0;i<result.length;i++) { //배열은 0부터 시작이다 
+				result[i]=n*(i+1); //배열에 값 넣기
+				System.out.print(n+"*"+(i+1)+"="+result[i]+"	");
+			}System.out.println();
+		}
+	}
+}
+```
