@@ -171,5 +171,23 @@ public class guguMain {
 
 8. 미션
 ```
+import java.util.Scanner;
 
+public class guguMission {
+	public static void main(String[] args) {
+		Scanner scanner=new Scanner(System.in);
+		System.out.print("숫자를 입력하라 (i,j) : ");
+		String inputValue =scanner.nextLine();
+		String[] splitedValue = inputValue.split(",");
+		
+		int i=Integer.parseInt(splitedValue[0]);
+		int j=Integer.parseInt(splitedValue[1]);
+		for(int n=1;n<i+1;n++) {
+			for(int m=1;m<j+1;m++) {
+				System.out.print(n+"*"+m+"="+n*m+"	");
+			}System.out.println();
+		}
+	}
+}
 ```
+![](C:\Users\C556\Desktop\guguMission.PNG)
